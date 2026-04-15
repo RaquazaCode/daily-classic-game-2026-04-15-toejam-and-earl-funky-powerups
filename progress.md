@@ -5,4 +5,5 @@
 - Selected twist: `funky power-up effects`.
 - Scaffolded daily game structure and deterministic game core implementation.
 - Added tests, self-check, build script, and Playwright capture pipeline.
-- Pending: install/verify/capture, git publish flow, PR merge, deployment, and automation record updates.
+- Verified install/test/build and produced Playwright screenshots + GIF captures.
+- Pending: push main + feature branch, PR merge, deploy wrapper run, and automation record updates.
