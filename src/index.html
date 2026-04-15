@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToeJam & Earl: Funky Powerups</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>ToeJam & Earl: Funky Powerups</h1>
+      <p class="subtitle">Collect all ship parts, dodge earthlings, and reach the elevator.</p>
+      <section class="hud" aria-label="Game status">
+        <div><span>Score</span><strong id="score">0</strong></div>
+        <div><span>Parts</span><strong id="parts">0/4</strong></div>
+        <div><span>Phase</span><strong id="phase">running</strong></div>
+        <div><span>Effect</span><strong id="effect">none</strong></div>
+        <div><span>Event</span><strong id="event">start</strong></div>
+      </section>
+      <canvas id="game" role="img" aria-label="Top-down city map playfield"></canvas>
+      <section class="controls">
+        <h2>Controls</h2>
+        <p>Move: Arrow keys / WASD | Pause: P | Reset: R | Restart after end: Enter</p>
+      </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #1f2a44 0%, #080b12 70%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: #f8f9fa;
+}
+
+main {
+  width: min(94vw, 900px);
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(5, 8, 16, 0.85);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+}
+
+h1 {
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: #ced4da;
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.hud div {
+  background: #18213b;
+  border: 1px solid #33436f;
+  border-radius: 10px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hud span {
+  font-size: 0.72rem;
+  color: #adb5bd;
+  text-transform: uppercase;
+}
+
+canvas {
+  width: 100%;
+  max-width: 680px;
+  border: 3px solid #33436f;
+  border-radius: 14px;
+  display: block;
+  margin: 0 auto;
+  image-rendering: pixelated;
+}
+
+.controls {
+  margin-top: 12px;
+  color: #dee2e6;
+}
+
+@media (max-width: 800px) {
+  .hud {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

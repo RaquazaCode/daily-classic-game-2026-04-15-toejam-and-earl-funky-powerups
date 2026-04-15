@@ -1,0 +1,26 @@
+{
+  "schema": "web_game_playwright_client",
+  "actions": [
+    {
+      "name": "opening-roam",
+      "buttons": ["left_mouse_button"],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 90
+    },
+    {
+      "name": "trigger-funky-cycle",
+      "buttons": ["left_mouse_button"],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 140
+    },
+    {
+      "name": "advance-pressure-phase",
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 240
+    }
+  ]
+}

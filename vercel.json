@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "framework": null,
+  "buildCommand": "/opt/homebrew/bin/pnpm build",
+  "outputDirectory": "dist",
+  "installCommand": "/opt/homebrew/bin/pnpm install",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    }
+  ]
+}
